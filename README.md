@@ -26,6 +26,10 @@ ELLSA 2 studies how a dialogue model can coordinate **speech, gestures, and faci
 
 [Highlights](#highlights) · [Release contents](#release-contents) · [Setup](#setup) · [Inference](#inference) · [Demo](#interactive-demo) · [Training](#training) · [Evaluation](#evaluation)
 
+
+## News
+- [2026-12] You can now try ELLSA 2 with [SGLang-Omni](https://github.com/sgl-project/sglang-omni/blob/main/docs/cookbook/ellsa2.md)! A big thanks to the SGLang-Omni team!
+
 ## Highlights
 
 - **Coordinated full-duplex interaction.** The full system described in the paper jointly models spoken interaction and non-verbal behavior, including reactions during verbal silence.
